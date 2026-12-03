@@ -88,11 +88,16 @@
   border-color: #c3e6cb;
 }
 
+/* Makes the entire page background cheese-coloured whenever the filter is active on screen */
+body:has(.feature-filter-tint) {
+  background-color: #fef3c7 !important;
+  transition: background-color 0.2s ease;
+}
+
+/* Keeps the text box clean without a double-box outline when full-screen is on */
 .feature-filter-tint {
-  background-color: #fef3c7 !important; /* cheese colour */
-  border: 2px solid #f59e0b;
+  background-color: transparent !important;
   padding: 20px;
-  border-radius: 8px;
 }
 
 
