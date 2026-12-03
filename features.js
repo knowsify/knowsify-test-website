@@ -29,6 +29,7 @@ function applyAccessibilityFeature(featureName, containerElement) {
       
     case 'filter':
       containerElement.classList.add('feature-filter-tint');
+      document.body.classList.add('full-page-filter-active');
       break;
       
     case 'font':
