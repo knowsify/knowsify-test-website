@@ -46,7 +46,8 @@ const users = [
     { id: "pxntstudent3037", password: "pxntstudent3037password"},
     { id: "pxntstudent3038", password: "pxntstudent3038password"},
     { id: "pxntstudent3039", password: "pxntstudent3039password"},
-    { id: "pxntstudent3040", password: "pxntstudent3040password"},    
+    { id: "pxntstudent3040", password: "pxntstudent3040password"},
+    { id: "Tester1",  password: "abc"},
     { id: "test123", password: "test123"},
     { id: "mohini75",  password: "mohini75"},
     { id: "test21", password: "test21"}
