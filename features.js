@@ -63,7 +63,7 @@ function cleanupActiveFeatures() {
 }
 
 function applyBionicText(container) {
-  container.style.wordSpacing = '0.22em';
+  container.style.wordSpacing = '0.18em';
 
   
   const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT, null, false);
