@@ -124,8 +124,8 @@ function setupSpotlight(container) {
 
   const bandHeight = 60; // height of reading box in pixels
 
-  activeFeatureListener = (e) => {
-    const y = e.clientY;
+  // 1. Define the helper function first so it's ready to use
+  const updateSpotlight = (y) => {
     const topLimit = Math.max(0, y - bandHeight / 2);
     const bottomLimit = y + bandHeight / 2;
 
@@ -144,6 +144,7 @@ function setupSpotlight(container) {
   const initialY = rect.top > 0 ? rect.top + 30 : window.innerHeight / 2;
   updateSpotlight(initialY);
 
+  
   activeFeatureListener = (e) => {
     updateSpotlight(e.clientY);
   };
