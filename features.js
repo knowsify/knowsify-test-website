@@ -140,6 +140,14 @@ function setupSpotlight(container) {
     )`;
   };
 
+  const rect = container.getBoundingClientRect();
+  const initialY = rect.top > 0 ? rect.top + 30 : window.innerHeight / 2;
+  updateSpotlight(initialY);
+
+  activeFeatureListener = (e) => {
+    updateSpotlight(e.clientY);
+  };
+
   document.addEventListener('mousemove', activeFeatureListener);
 }
 
