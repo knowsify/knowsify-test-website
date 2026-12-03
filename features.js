@@ -63,6 +63,7 @@ function cleanupActiveFeatures() {
 }
 
 function applyBionicText(container) {
+  container.classList.add('bionic-active');
   const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT, null, false);
   let node;
   while (node = walker.nextNode()) {
