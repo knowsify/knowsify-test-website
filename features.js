@@ -140,14 +140,14 @@ function setupSpotlight(container) {
     )`;
   };
 
-  const rect = container.getBoundingClientRect();
-  const initialY = rect.top > 0 ? rect.top + 30 : window.innerHeight / 2;
-  updateSpotlight(initialY);
+  updateSpotlight(window.innerHeight * 0.3);
 
-  
+  // 2. Switch over to tracking the mouse as soon as they move it
   activeFeatureListener = (e) => {
     updateSpotlight(e.clientY);
   };
+
+  
 
   document.addEventListener('mousemove', activeFeatureListener);
 }
