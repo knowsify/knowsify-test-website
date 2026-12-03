@@ -45,6 +45,8 @@ function applyAccessibilityFeature(featureName, containerElement) {
 
 // global cleanup function to call when leaving the reading screen
 function cleanupActiveFeatures() {
+
+  document.body.classList.remove('full-page-filter-active');
   // remove DOM elements (ruler bar or spotlight overlay)
   document.querySelectorAll('.reading-ruler').forEach(el => el.remove());
   
