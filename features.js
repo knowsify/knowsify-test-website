@@ -63,7 +63,10 @@ function cleanupActiveFeatures() {
 }
 
 function applyBionicText(container) {
-  container.classList.add('bionic-active');
+  container.style.wordSpacing = '0.45em';
+  container.style.letterSpacing = '0.04em';
+  container.style.lineHeight = '2.0';
+  
   const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT, null, false);
   let node;
   while (node = walker.nextNode()) {
