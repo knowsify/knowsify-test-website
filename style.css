@@ -97,3 +97,7 @@ body.full-page-filter-active {
   padding: 20px;
 }
 
+.bionic-active {
+  line-height: 1.8 !important;
+  word-spacing: 0.15em !important;
+}
